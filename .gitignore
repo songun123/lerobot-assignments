@@ -1,0 +1,18 @@
+# LeRobot training outputs
+outputs/
+
+# Python and Jupyter cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local training weights
+*.safetensors
+*.pth
+*.pt
+*.ckpt
+
+# Local environment and secrets
+.env
+.venv/
+wandb/
