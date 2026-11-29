@@ -1,0 +1,11 @@
+{
+  "recorded_action_mae": 2.9343700766563416,
+  "red_blue_mae": 0.11113880202174187,
+  "red_paraphrase_mae": 0.7112352468073369,
+  "blue_paraphrase_mae": 0.6420464284718037,
+  "mean_first_action_ms_excluding_first": 661.9556578945393,
+  "frames": 20,
+  "model": "C:\\Users\\손건\\lerobot\\outputs\\train\\smolvla_assignment5_10k\\checkpoints\\008000\\pretrained_model",
+  "dataset": "rimur01/so101-assignment1-50-new",
+  "scope": "Training dataset frames; independent first-action replay, not closed-loop, not language task success or held-out generalization. Same seed per frame across prompts."
+}
